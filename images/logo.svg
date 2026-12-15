@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="58" fill="#0d1117" stroke="#f0a500" stroke-width="2"/>
+  <!-- Austrian A -->
+  <text x="60" y="52" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#f0a500" text-anchor="middle">A</text>
+  <!-- Hedge line (put option payoff curve) -->
+  <polyline points="15,90 42,90 70,45 105,28" stroke="#f0a500" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="105" cy="28" r="3" fill="#f0a500"/>
+</svg>
